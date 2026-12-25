@@ -1,0 +1,21 @@
+NAVIDAD MAGICA 3D - COMO PERSONALIZAR TUS FOTOS Y NOTAS
+
+1. Abre script.js con Bloc de notas o Visual Studio Code.
+2. Busca la sección REGALOS_COMPARTIDOS al principio del archivo.
+3. Cambia las notas que están entre comillas.
+4. Pon tus cinco fotos dentro de la carpeta fotos.
+5. Nombra tus fotos exactamente así:
+   regalo1.jpg
+   regalo2.jpg
+   regalo3.jpg
+   regalo4.jpg
+   regalo5.jpg
+   Si tus fotos son PNG, cambia .jpg por .png también en script.js.
+6. Sube a GitHub index.html, style.css, script.js y la carpeta fotos completa.
+7. Espera a que GitHub Pages publique los cambios y abre el enlace.
+
+IMPORTANTE:
+- Ya no se guardan las fotos/notas en localStorage del navegador.
+- Las fotos y notas quedan incluidas como archivos del sitio, así todos los visitantes ven lo mismo.
+- Para cambiar una foto o nota después, modifica el archivo correspondiente y vuelve a subirlo a GitHub.
+- No pongas datos privados: todo lo publicado en un repositorio público puede ser visto por otras personas.
